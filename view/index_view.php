@@ -98,10 +98,7 @@
         function closeModal() {
             document.getElementById('detailModal').classList.add('hidden');
         }
-        
-        document.addEventListener('keydown', function(event) {
-            if (event.key === "Escape") { closeModal(); }
-        });
+    
     </script>
 </body>
 </html>
