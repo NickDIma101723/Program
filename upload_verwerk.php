@@ -76,7 +76,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     header("Location: upload.php");
     exit();
 }
-
+// Functie om een thumbnail te maken
 function createThumbnail($source, $destination, $maxWidth, $maxHeight, $mimeType) {
     list($width, $height) = getimagesize($source);
     $ratio = $width / $height;
