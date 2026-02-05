@@ -62,7 +62,7 @@
             </form>
 
             <div class="mt-6 text-center">
-                <a href="overzicht.php" class="text-[#c1121f] hover:underline">Bekijk alle ruimte objecten</a>
+                <a href="index.php" class="text-[#c1121f] hover:underline">Bekijk alle ruimte objecten</a>
             </div>
         </div>
     </div>

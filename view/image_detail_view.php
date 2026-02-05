@@ -9,7 +9,7 @@
 <body class="bg-[#fdf0d5] font-sans p-6">
 
 <div class="max-w-4xl mx-auto">
-    <a href="overzicht.php" class="inline-flex items-center text-[#c1121f] hover:text-[#8a0b14] font-bold mb-6 transition duration-150">
+    <a href="index.php" class="inline-flex items-center text-[#c1121f] hover:text-[#8a0b14] font-bold mb-6 transition duration-150">
         <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
         Terug naar overzicht
     </a>
